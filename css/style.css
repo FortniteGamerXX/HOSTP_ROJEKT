@@ -22,8 +22,6 @@ display: grid;
 grid-area: swr;
 grid-template-rows: 50% 50%;
 grid-template-columns: 50% 50%;
-padding: 10px;
-border: 10px solid tan;
 border: solid 5px var(--main-color-);
 }
 
@@ -32,16 +30,16 @@ border: solid 5px var(--main-color-);
 .in_sub_wr{
     background-color: var(--second-color-);
     margin: 10px;
-    back
 }
 #wrapper{
     display: grid;
     grid-template-areas: 
     'hd intnav'
+    'hd filler'
     'swr swr'
     'ft ft';
-    grid-template-rows: 10% 60% auto;
-    grid-template-columns: 30% auto;
+    grid-template-rows: 10% 15% 60% auto;
+    grid-template-columns: 60% auto;
     height: 100vh;
     width: 100vw;
     gap: 10px;
@@ -49,10 +47,14 @@ border: solid 5px var(--main-color-);
     place-self: center;
     margin: 0;
 }
+#wrapper {
+    border-radius: 10px;
+}
 #idx_head{
     background-color: var(--second-color-);
     grid-area: hd;
-    font-size: 3rem;
+    background-image: url(../img/Logo.png);
+    background-size: 100% 100%;
     text-align: center;
     font-family: candy;
     border: 10px solid --se-;  
@@ -60,17 +62,29 @@ border: solid 5px var(--main-color-);
 }
 #idx_head.h1{
     font-family: candy;
+    
 }
 #inter_nav{
-    background-color: rgb(172, 165, 165);
+    background-color: var(--trird-color-);
     grid-area: intnav;
     border: solid 5px var(--main-color-);
     display: flex;
     justify-content: space-around;
     align-items: center;
-    font
+    font-size: 2rem;
 }
-
+#inter_nav a:hover{
+    color: var(--main-color-);
+    font-size: 2.5rem;
+    transition: all ease 0.2s;
+}
+#filler{
+    grid-area: filler;
+    overflow: hidden;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
 #idx_feet{
     grid-area: ft;
     background-color: var(--trird-color-);
