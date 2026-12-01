@@ -3,9 +3,10 @@
     src: url("../misc/Candy\ Ai.ttf");
 }
 :root{
-    --main-color-:#f54f97;
-    --second-color-:#FF7A54;
-    --trird-color-:#ffebcc;
+    --main-color-:rgb(245, 79, 151);
+    --second-color-:rgb(255, 122, 84);
+    --second-color-text:rgb(255, 122, 84,0.8) ;
+    --trird-color-:rgb(255, 235, 204);
     
 }
 body{
@@ -20,8 +21,7 @@ color: black;
 background-color: none;
 display: grid;
 grid-area: swr;
-grid-template-rows: 50% 50%;
-grid-template-columns: 50% 50%;
+grid-template-columns: 50% auto;
 border: solid 5px var(--main-color-);
 }
 
@@ -30,7 +30,24 @@ border: solid 5px var(--main-color-);
 .in_sub_wr{
     background-color: var(--second-color-);
     margin: 10px;
+    text-indent: 10px;
+    height: auto;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1oqzRrUm2YiBYmIjZKRWhCUk2JCuPJ0rUOHDiBhsp1w&s=10);
+    background-size: 100% 100%;
 }
+.in_sub_wr h1{
+    font-weight: 100;
+    font-size: 5rem;
+    background-color: var(--second-color-text);
+}
+.in_sub_wr p{
+    font-family: cursive;
+    font-size: 2rem;
+background-color: var(--second-color-text) ;
+}
+
 #wrapper{
     display: grid;
     grid-template-areas: 
@@ -85,6 +102,13 @@ border: solid 5px var(--main-color-);
     width: 100%;
     height: 100%;
 }
+#art_1{
+}
+#art_2{
+}
+
+
+
 #idx_feet{
     grid-area: ft;
     background-color: var(--trird-color-);
