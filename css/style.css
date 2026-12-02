@@ -5,9 +5,12 @@
 :root{
     --main-color-:rgb(245, 79, 151);
     --second-color-:rgb(255, 122, 84);
-    --second-color-text:rgb(255, 122, 84,0.8) ;
+    --second-color-text:rgb(255, 122, 84,0.9) ;
     --trird-color-:rgb(255, 235, 204);
     
+}
+*{
+    border-radius: 10px;
 }
 body{
     background-color: var(--trird-color-);
