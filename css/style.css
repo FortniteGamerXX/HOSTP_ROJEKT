@@ -134,7 +134,7 @@ body {
     color: var(--main-color-);
     font-size: 3rem;
     rotate: -10deg;
-    transition: all ease 0.2s;
+    transition: all ease 0.5s;
 }
 
 .filler {
@@ -172,7 +172,7 @@ body {
 }
 .cards:hover{
     scale: 1.2;
-    translate: 0 -5vh;
+    translate: 0 5vh;
     transition: all ease 0.5s;
     border: black solid;
 }
