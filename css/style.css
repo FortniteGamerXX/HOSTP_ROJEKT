@@ -2,121 +2,229 @@
     font-family: candy;
     src: url("../misc/Candy\ Ai.ttf");
 }
-:root{
-    --main-color-:rgb(245, 79, 151);
-    --second-color-:rgb(255, 122, 84);
-    --second-color-text:rgb(255, 122, 84,0.9) ;
-    --trird-color-:rgb(255, 235, 204);
-    
+
+:root {
+    --main-color-: rgb(245, 79, 151);
+    --second-color-: rgb(255, 122, 84);
+    --second-color-text: rgb(255, 122, 84, 0.9);
+    --trird-color-: rgb(255, 235, 204);
+
 }
-*{
+
+* {
     border-radius: 10px;
 }
-body{
+
+body {
     background-color: var(--trird-color-);
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    background: linear-gradient(rgb(0,0,0,0),rgb(0,0,0,0.5),url(https://m.media-amazon.com/images/I/61loIyWN-TL._AC_UF894,1000_QL80_.jpg));
+    background: linear-gradient(rgb(0, 0, 0, 0), rgb(0, 0, 0, 0.5), url(https://m.media-amazon.com/images/I/61loIyWN-TL._AC_UF894,1000_QL80_.jpg));
     background-size: cover;
     background-position: center;
 }
-#sub-wrapper{
-color: black;
-background-color: none;
-display: grid;
-grid-area: swr;
-grid-template-columns: 50% auto;
-border: solid 5px var(--main-color-);
+
+#sub_wrapper {
+    color: black;
+    background-color: none;
+    display: grid;
+    grid-area: swr;
+    grid-template-columns: 50% auto;
+    border: solid 5px var(--main-color-);
 }
 
-#art_1{
-}
-.in_sub_wr{
+#art_1 {}
+
+.in_sub_wr {
     background-color: var(--second-color-);
     margin: 10px;
     text-indent: 10px;
     height: auto;
     overflow-y: scroll;
     overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: var(--main-color-) var(--trird-color-);
+
     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1oqzRrUm2YiBYmIjZKRWhCUk2JCuPJ0rUOHDiBhsp1w&s=10);
     background-size: 100% 100%;
 }
-.in_sub_wr h1{
+
+.in_sub_wr h1 {
     font-weight: 100;
     font-size: 5rem;
     background-color: var(--second-color-text);
 }
-.in_sub_wr p{
+
+.in_sub_wr p {
     font-family: cursive;
     font-size: 2rem;
-background-color: var(--second-color-text) ;
+    background-color: var(--second-color-text);
 }
 
-#wrapper{
+#wrapper {
     display: grid;
-    grid-template-areas: 
-    'hd intnav'
-    'hd filler'
-    'swr swr'
-    'ft ft';
+    grid-template-areas:
+        'hd intnav'
+        'hd filler'
+        'swr swr'
+        'ft ft';
     grid-template-rows: 10% 15% 60% auto;
     grid-template-columns: 60% auto;
     height: 100vh;
     width: 100vw;
     gap: 10px;
-    place-content:top;
+    place-content: top;
     place-self: center;
     margin: 0;
 }
+
 #wrapper {
     border-radius: 10px;
 }
-#idx_head{
+
+#idx_head {
     background-color: var(--second-color-);
     grid-area: hd;
     background-image: url(../img/Logo.png);
     background-size: 100% 100%;
     text-align: center;
     font-family: candy;
-    border: 10px solid --se-;  
+    border: 10px solid --se-;
     border: solid 5px var(--main-color-);
 }
-#idx_head.h1{
+
+#idx_head.h1 {
     font-family: candy;
-    
+
 }
-#inter_nav{
+
+.inter_nav {
     background-color: var(--trird-color-);
-    grid-area: intnav;
     border: solid 5px var(--main-color-);
     display: flex;
     justify-content: space-around;
     align-items: center;
     font-size: 2rem;
 }
-#inter_nav a:hover{
+
+.inter_nav2 {
+    background-color: var(--trird-color-);
+    border: solid 5px var(--main-color-);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 2.5rem;
+}
+
+#inter_nav1 {
+    grid-area: intnav;
+}
+
+#inter_nav2 {
+    grid-area: intnav2;
+}
+
+.inter_nav a:hover {
     color: var(--main-color-);
     font-size: 2.5rem;
+    rotate: 10deg;
     transition: all ease 0.2s;
 }
-#filler{
+
+.inter_nav2 a:hover {
+    color: var(--main-color-);
+    font-size: 3rem;
+    rotate: -10deg;
+    transition: all ease 0.2s;
+}
+
+.filler {
     grid-area: filler;
     overflow: hidden;
     object-fit: cover;
     width: 100%;
     height: 100%;
 }
-#art_1{
-}
-#art_2{
-}
+
+#art_1 {}
+
+#art_2 {}
 
 
 
-#idx_feet{
+#idx_feet {
     grid-area: ft;
     background-color: var(--trird-color-);
     border: solid 5px var(--main-color-);
 }
-body{
+
+body {
     margin: 0px;
+}
+
+.cards {
+    background-color: var(--second-color-);
+    height: 95%;
+    width: 12.5%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+
+}
+.cards:hover{
+    scale: 1.2;
+    translate: 0 -5vh;
+    transition: all ease 0.5s;
+    border: black solid;
+}
+.c_img {
+    width: 100%;
+    height: 40%;
+    background-image: url(../img/AMERIMACANDY.png);
+    background-size: 100% 100%;
+}
+
+.cards header {
+    width: 100%;
+    height: 15%;
+    font-size: 2.3rem;
+    text-align: center;
+    text-decoration: underline overline;
+}
+
+.cards article {
+    width: 100%;
+    height: auto;
+    font-size: 1.2vh;
+    font-weight: bold;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+
+#wrapper_gt {
+    display: grid;
+    grid-template-areas:
+        'intnav hd hd'
+        'intnav2 hd hd'
+        'swr_gt swr_gt swr_gt'
+        'ft ft ft';
+    grid-template-rows: 10% 10% 65% auto;
+    grid-template-columns: 25% 25% auto;
+    height: 100vh;
+    width: 100vw;
+    gap: 10px;
+    place-content: top;
+    place-self: center;
+    margin: 0;
+}
+
+#sub_wrapper_gt {
+    color: black;
+    background-color: none;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-content: center;
+    grid-area: swr_gt;
+    border: solid 5px var(--main-color-);
 }
