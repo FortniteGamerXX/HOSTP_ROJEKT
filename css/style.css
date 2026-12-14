@@ -21,7 +21,8 @@ body {
     background-size: cover;
     background-position: center;
 }
-#gt{
+
+#gt {
     background-image: linear-gradient(var(--second-color-), var(--third-color-));
 }
 
@@ -30,7 +31,7 @@ body {
     display: grid;
     grid-area: swr;
     grid-template-columns: 50% auto;
-    
+
 }
 
 .in_sub_wr {
@@ -39,10 +40,10 @@ body {
     text-indent: 10px;
     height: auto;
     overflow-y: scroll;
-    overflow-x: hidden; 
-    scrollbar-color: var(--main-color-) rgba(0, 0, 0, 1);  
-   /*  border:  10px solid var(--main-color-); */
-   background-image: linear-gradient(90deg,var(--main-color-),var(--second-color-));
+    overflow-x: hidden;
+    scrollbar-color: var(--main-color-) rgba(0, 0, 0, 1);
+    /*  border:  10px solid var(--main-color-); */
+    background-image: linear-gradient(90deg, var(--main-color-), var(--second-color-));
 
     /* background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1oqzRrUm2YiBYmIjZKRWhCUk2JCuPJ0rUOHDiBhsp1w&s=10); */
     background-size: 100% 100%;
@@ -74,6 +75,7 @@ body {
     place-self: center;
     margin: 0;
 }
+
 #wrapper {
     border-radius: 10px;
 }
@@ -85,13 +87,13 @@ body {
     background-size: 100% 100%;
     text-align: center;
     font-family: candy;
-    
+
 }
 
 
 #idx_head.h1 {
     font-family: candy;
-    
+
 }
 
 .inter_nav {
@@ -103,7 +105,7 @@ body {
 }
 
 .inter_nav2 {
-    
+
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -120,7 +122,7 @@ body {
 
 .inter_nav a:hover {
     font-size: 2.5rem;
-    rotate: random(-10deg,-20deg,1deg);
+    rotate: random(-10deg, -20deg, 1deg);
     transition: all ease 0.5s;
 }
 
@@ -142,9 +144,8 @@ body {
 
 #idx_feet {
     grid-area: ft;
-    /* background-color: var(--third-color-); */
-    
-    font-size: 2em;
+    background-color: var(--third-color-);
+        font-size: 2em;
 }
 
 body {
@@ -158,14 +159,16 @@ body {
     padding: 10px;
     display: flex;
     flex-direction: column;
-    
+
 }
-.cards:hover{
+
+.cards:hover {
     scale: 1.2;
     translate: 0 5vh;
     transition: all ease 0.5s;
     border: black solid;
 }
+
 .c_img {
     width: 100%;
     height: 40%;
@@ -194,12 +197,11 @@ body {
 #wrapper_gt {
     display: grid;
     grid-template-areas:
-    'intnav hd hd'
-    'intnav2 hd hd'
-    'swr_gt swr_gt swr_gt'
-    'ft ft ft';
-    grid-template-rows: 10% 10% 65% auto;
-    grid-template-columns: 25% 25% auto;
+        'intnav  hd'
+        'swr_gt swr_gt'
+        'ft ft';
+    grid-template-rows: 20% 65% auto;
+    grid-template-columns: 45% auto;
     height: 100vh;
     width: 100vw;
     gap: 10px;
@@ -214,25 +216,41 @@ body {
     flex-wrap: wrap;
     align-content: center;
     grid-area: swr_gt;
-    
+
 }
 
+#idx_head_gt {
+    /* background-color: var(--second-color-); */
+    grid-area: hd;
+    background-image: url(../img/godistyper.png);
+    background-size: 100% 100%;
+    text-align: center;
+    font-family: candy;
+
+}
 
 #wrapper_hsg {
     display: grid;
     grid-template-areas:
-    'hd hd'
-    'intnav intnav'
-    'art1 as1';
-    grid-template-rows: 20% 15% auto;
-    grid-template-columns: random(10%,90%) auto;
+        'hd hd'
+        'intnav intnav'
+
+        'art1 art1'
+        'art2 art2'
+        'art3 art3'
+        'art4 art4'
+
+        'ft ft';
+    grid-template-rows: 20% 15% repeat(4,20%) auto;
+    grid-template-columns: 50% auto;
     height: 100vh;
-    width: 99lvw;
-    gap: 10px;
+    width: 99vw;
+    gap: 20px;
     place-self: center;
     margin: 0;
 }
-#inter_nav3{
+
+#inter_nav3 {
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -240,38 +258,54 @@ body {
     background-image: url(../img/longstång.png);
     background-size: 100% 100%;
 }
-#inter_nav3 p a{
+
+#inter_nav3 p a {
     display: inline;
     background-color: var(--second-color-);
     font-family: sans-serif;
     text-decoration: none;
 }
-#inter_nav3 a:hover{
+
+#inter_nav3 a:hover {
     font-size: 1.5em;
-    transition:  ease 0.5s;
+    transition: ease 0.5s;
     color: white;
 }
 
-#idx_head_hsg{
-        /* background-color: var(--second-color-); */
-        grid-area: hd;
-        background-image: url(../img/hur_godis_skapas.png);
-        background-size: 90% 100%;
-        background-position: center;
-        background-repeat: no-repeat;
-        text-align: center;
-        font-family: candy;
-    }
-    .hsg_sec{
-        background-color: var(--third-color-);
-        width: 100%;
-    }
-    #art1{
-        grid-area: art1;
-    }
-    #as1{
-        grid-area: as1;
-        width: 100%;
-        height: 100%;
-        hi
-    }
+#idx_head_hsg {
+    /* background-color: var(--second-color-); */
+    grid-area: hd;
+    background-image: url(../img/hur_godis_skapas.png);
+    background-size: 90% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    font-family: candy;
+}
+
+.hsg_sc {
+    background-color: var(--third-color-);
+    width: 100%;
+    display: grid;
+    grid-template-columns: 40% auto;
+    grid-template-rows: 100%;
+    font-size: 2em;
+    place-content: center;
+    
+}
+.hsg_as_img{
+    width: 100%;
+    height: 100%;
+}
+#art1 {
+    grid-area: art1;
+}
+#art2 {
+    grid-area: art2;
+}
+#art3{
+    grid-area: art3;
+}
+#art4{
+    grid-area: art4;
+}
