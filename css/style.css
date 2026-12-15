@@ -19,8 +19,7 @@ body {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     background: linear-gradient(var(--second-color-), var(--third-color-));
     background-size: 99vw 200vh;
-    bag
-    background-position: center;
+    bag background-position: center;
 }
 
 #gt {
@@ -206,10 +205,10 @@ body {
         'swr_gt swr_gt'
         'swr_gt2 swr_gt2'
         'ft ft';
-    grid-template-rows: 15% repeat(2,40%) auto;
+    grid-template-rows: 15% repeat(2, 40%) auto;
     grid-template-columns: 45% auto;
     height: 150vh;
-    width: 100vw;
+    width: 99vw;
     gap: 10px;
     place-self: center;
     margin: 0;
@@ -225,11 +224,19 @@ body {
 }
 
 .subwrp_gt {
+    border: 1px solid;
+}
+
+.subwrp_gt_sc {
     display: flex;
     color: black;
     justify-content: space-around;
     flex-wrap: wrap;
     align-content: center;
+}
+
+.subwrp_gt h2 {
+    font-size: 5rem;
 }
 
 #idx_head_gt {
