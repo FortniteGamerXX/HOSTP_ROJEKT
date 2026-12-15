@@ -232,7 +232,7 @@ body {
     height: 100%;
 }
 
-.subwrp_gt h2 {
+.subwrp_gt h1 {
     font-size: 5rem;
 }
 
@@ -297,7 +297,6 @@ body {
 }
 
 .hsg_sc {
-    background-color: none;
     width: 100%;
     display: grid;
     grid-template-columns: 80rem 80rem;
@@ -329,8 +328,7 @@ body {
 }
 
 #hsg_footer {
-    background-color: none;
-    background-image: none;
+    font-size: 3rem;
 }
 
 #art1 {
