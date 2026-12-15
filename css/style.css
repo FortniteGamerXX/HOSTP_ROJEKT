@@ -4,10 +4,10 @@
 }
 
 :root {
-    --main-color-: rgb(245, 79, 151);
-    --second-color-: rgb(255, 122, 84);
+    --main-color-: #f54f97;
+    --second-color-: #ff7a54;
     --second-color-text: rgb(255, 122, 84, 0.9);
-    --third-color-: rgb(255, 235, 204);
+    --third-color-: #fffa7e;
 
 }
 
@@ -17,13 +17,9 @@
 
 body {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    background: linear-gradient(var(--second-color-), var(--third-color-));
-    background-size: 99vw 3000vh;
+    background: linear-gradient(var(--third-color-),var(--second-color-));
+    background-size: 99vw 400vh;
     background-position: center;
-}
-
-#gt {
-    background-image: linear-gradient(var(--second-color-), var(--third-color-));
 }
 
 #sub_wrapper {
@@ -197,8 +193,8 @@ body {
     display: grid;
     grid-template-areas:
         'intnav  hd'
-        'swr_gt swr_gt'
         'swr_gt2 swr_gt2'
+        'swr_gt swr_gt'
         'ft ft';
     grid-template-rows: 10% repeat(2, 55%) 300px;
     grid-template-columns: 45% auto;
@@ -259,7 +255,7 @@ body {
         'art3 art3'
         'art4 art4'
         'ft ft';
-    grid-template-rows: 20vh 10vh repeat(4, 30%) auto;
+    grid-template-rows: 20vh 10vh repeat(4, 30%) 200px;
     grid-template-columns: 50% auto;
     height: 200vh;
     width: 99vw;
