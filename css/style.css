@@ -18,7 +18,7 @@
 body {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     background: linear-gradient(var(--second-color-), var(--third-color-));
-    background-size: 99vw 200vh;
+    background-size: 99vw 3000vh;
     background-position: center;
 }
 
@@ -180,7 +180,6 @@ body {
     font-size: 3rem;
     margin: 10px 0;
     text-align: center;
-    text-decoration: underline overline;
     text-align: center;
 }
 
@@ -201,9 +200,10 @@ body {
         'swr_gt swr_gt'
         'swr_gt2 swr_gt2'
         'ft ft';
-    grid-template-rows: 10% repeat(2, 35%) auto;
+    grid-template-rows: 10% repeat(2, 55%) 300px;
     grid-template-columns: 45% auto;
-    height: 220vh;
+    height: 160vh;
+    background-image: linear-gradient(var(--main-color-),--third-color-);
     width: 99vw;
     gap: 10px;
     place-self: center;
