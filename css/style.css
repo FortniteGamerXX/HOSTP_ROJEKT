@@ -18,7 +18,8 @@
 body {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     background: linear-gradient(var(--second-color-), var(--third-color-));
-    background-size: cover;
+    background-size: 99vw 200vh;
+    bag
     background-position: center;
 }
 
@@ -109,25 +110,27 @@ body {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    font-size: 2.5em;
+    font-size: 3.5em;
 }
 
 .inter_nav {
     grid-area: intnav;
+    font-size: 3rem;
 }
 
 #inter_nav2 {
+    font-size: 3rem;
     grid-area: intnav2;
 }
 
 .inter_nav a:hover {
-    font-size: 2.5rem;
+    font-size: 4rem;
     rotate: random(-10deg, -20deg, 1deg);
     transition: all ease 0.5s;
 }
 
 .inter_nav2 a:hover {
-    font-size: 3rem;
+    font-size: 4rem;
     rotate: 10deg;
     transition: all ease 0.5s;
 }
@@ -144,8 +147,8 @@ body {
 
 .idx_feet {
     grid-area: ft;
-    background-color: var(--third-color-);
     font-size: 2em;
+    border: 5px var(--main-color-) solid;
 }
 
 body {
@@ -159,12 +162,14 @@ body {
     padding: 10px;
     display: flex;
     flex-direction: column;
+    font-family: sans-serif;
+    font-size: 1.5em;
 
 }
 
 .cards:hover {
-    scale: 1.2;
-    translate: 0 5vh;
+    scale: 1.3;
+    translate: 0 2vh;
     transition: all ease 0.5s;
     border: black solid;
 }
@@ -199,10 +204,11 @@ body {
     grid-template-areas:
         'intnav  hd'
         'swr_gt swr_gt'
+        'swr_gt2 swr_gt2'
         'ft ft';
-    grid-template-rows: 20% 65% auto;
+    grid-template-rows: 15% repeat(2,40%) auto;
     grid-template-columns: 45% auto;
-    height: 100vh;
+    height: 150vh;
     width: 100vw;
     gap: 10px;
     place-self: center;
@@ -210,13 +216,20 @@ body {
 }
 
 #sub_wrapper_gt {
-    color: black;
+    grid-area: swr_gt;
+
+}
+
+#sub_wrapper_gt_2 {
+    grid-area: swr_gt2;
+}
+
+.subwrp_gt {
     display: flex;
+    color: black;
     justify-content: space-around;
     flex-wrap: wrap;
     align-content: center;
-    grid-area: swr_gt;
-
 }
 
 #idx_head_gt {
@@ -252,7 +265,7 @@ body {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    font-size: 3em;
+    font-size: 4rem;
     background-image: url(../img/longstång.png);
     background-size: 100% 100%;
 }
@@ -265,7 +278,7 @@ body {
 }
 
 #inter_nav3 a:hover {
-    font-size: 2em;
+    font-size: 1.5em;
     transition: ease 0.5s;
     color: white;
 }
@@ -289,15 +302,21 @@ body {
     grid-template-rows: 100%;
     font-size: 2em;
     place-content: center;
+    background-color: rgb(255, 235, 204, 0.1);
 
 }
 
 .hsg_sc h4 {
+    margin: 10px;
+    border: 1px var(--main-color-) dashed;
     font-size: 2em;
     font-family: 'Courier New', Courier, monospace;
-    
+
 }
-.hsg_sc P{
+
+.hsg_sc P {
+    margin: 10px;
+    border: 1px var(--main-color-) dashed;
     font-size: 2rem;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
@@ -307,8 +326,9 @@ body {
     height: 100%;
 }
 
-#hsg_footer{
+#hsg_footer {
     background-color: none;
+    background-image: none;
 }
 
 #art1 {
