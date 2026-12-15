@@ -17,7 +17,7 @@
 
 body {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    background: linear-gradient(var(--third-color-), var(--second-color-));
+    background: linear-gradient(var(--second-color-), var(--third-color-));
     background-size: cover;
     background-position: center;
 }
@@ -57,7 +57,7 @@ body {
 
 .in_sub_wr p {
     font-family: cursive;
-    font-size: 2rem;
+    font-size: 3rem;
 }
 
 #wrapper {
@@ -142,10 +142,10 @@ body {
 
 
 
-#idx_feet {
+.idx_feet {
     grid-area: ft;
     background-color: var(--third-color-);
-        font-size: 2em;
+    font-size: 2em;
 }
 
 body {
@@ -234,14 +234,12 @@ body {
     grid-template-areas:
         'hd hd'
         'intnav intnav'
-
         'art1 art1'
         'art2 art2'
         'art3 art3'
         'art4 art4'
-
         'ft ft';
-    grid-template-rows: 20vh 15vh repeat(4,15%) auto;
+    grid-template-rows: 20vh 10vh repeat(4, 19%) auto;
     grid-template-columns: 50% auto;
     height: 200vh;
     width: 99vw;
@@ -284,28 +282,47 @@ body {
 }
 
 .hsg_sc {
-    background-color: var(--third-color-);
+    background-color: none;
     width: 100%;
     display: grid;
-    grid-template-columns: 40% auto;
+    grid-template-columns: 80rem 80rem;
     grid-template-rows: 100%;
     font-size: 2em;
     place-content: center;
+
+}
+
+.hsg_sc h4 {
+    font-size: 2em;
+    font-family: 'Courier New', Courier, monospace;
     
 }
-.hsg_as_img{
+.hsg_sc P{
+    font-size: 2rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.hsg_as_img {
     width: 100%;
     height: 100%;
 }
+
+#hsg_footer{
+    background-color: none;
+}
+
 #art1 {
     grid-area: art1;
 }
+
 #art2 {
     grid-area: art2;
 }
-#art3{
+
+#art3 {
     grid-area: art3;
 }
-#art4{
+
+#art4 {
     grid-area: art4;
 }
